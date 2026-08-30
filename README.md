@@ -1,3 +1,5 @@
+
+
 [![NIPS](https://img.shields.io/badge/NeurIPS-2023-blue)](https://neurips.cc/virtual/2023/poster/69873)
 [![arXiv](https://img.shields.io/badge/arXiv-2304.01575-b31b1b.svg?)](https://arxiv.org/abs/2304.01575)
 [![Poster](https://img.shields.io/badge/%E2%87%A9-Poster-%23228B22.svg)](https://github.com/FilippoMB/The-expressive-power-of-pooling-in-GNNs/tree/main/figs/GNN_pool_expressiveness.pdf)
@@ -14,7 +16,7 @@ In a nutshell, a graph pooling operator can be expressed as the composition of 3
 More details about the Select-Reduce-Connect framework can be found [here](https://github.com/danielegrattarola/SRC).
 
 If certain conditions are met on the GNN layers before pooling, on the $\texttt{SEL}$, and on the $\texttt{RED}$ functions, then enough information is preserved in the coarsened graph.
-In particular, if two graphs $\mathcal{G}_ 1$ and $\mathcal{G}_ 2$ are WL-distinguishable, their coarsened versions $\mathcal{G}_ {1_P}$ and $\mathcal{G}_{2_P}$ will also be WL-dinstinguishable.
+In particular, if two graphs $\mathcal{G}_ 1$ and $\mathcal{G}_ 2$ are WL-distinguishable, their coarsened versions $\mathcal{G}_ {1_P}$ and $\mathcal{G}_{2_P}$ will also be WL-distinguishable.
 
 <img src="./figs/framework.png" width="523" height="235">
 
